@@ -1,0 +1,24 @@
+{
+    "name": "syntaxic/fpdf",
+    "version": "1.86.0",
+    "homepage": "https://syntaxic.cloud",
+    "description": "FPDF is a PHP class which allows to generate PDF files with pure PHP, packaged under Syntaxic. F from FPDF stands for Free: you may use it for any kind of usage and modify it to suit your needs.",
+    "type": "library",
+    "keywords": ["pdf", "fpdf", "syntaxic"],
+    "license": "permissive",
+    "authors": [
+        {
+            "name": "Olivier Plathey",
+            "homepage": "http://fpdf.org/"
+        },
+        {
+            "name": "Syntaxic Labs",
+            "homepage": "https://syntaxic.cloud"
+        }
+    ],
+    "autoload": {
+        "classmap": [
+            "fpdf.php"
+        ]
+    }
+}
